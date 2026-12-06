@@ -16,7 +16,22 @@ A simple demo project using an Arduino UNO R4 WiFi to teach myself some embedded
 
 ### Hardware List (BOM)
 
+- 1x Arduino_UNO_R4_WiFi_Microcontroller
+- 1x LED_ARGB
+- 1x HY1602E
+- 1x Potentiometer
+- 1x 4.7K
+- 3x 220
+- 1x 10K
+- 1x SW_Push_Open_Dual
+- 1x DHT11
+
 ### Pinout Table
+
+| Arduino Pin | Connection | Connection Component |
+| ------------- | -------------- | -------------- |
+| R2 | DATA | DHT11 |
+
 
 ### Schematic
 
