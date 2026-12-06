@@ -1,1 +1,22 @@
+# Secrets
 firmware/arduino_secrets.h
+secrets.h
+.env
+
+# Build output
+.pio/
+build/
+*.elf
+*.bin
+*.hex
+
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.bak
+
+# Editors and OS
+.vscode/
+.DS_Store
