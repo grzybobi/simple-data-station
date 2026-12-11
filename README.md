@@ -28,7 +28,7 @@ A simple demo project using an Arduino UNO R4 WiFi to teach myself some embedded
 | Arduino UNO R4 WiFi | 1 | - | Main microcontroller board | 
 | HY1602E | 1 | - | 16x2 LCD Screen
 | LED_ARGB | 1 | - | Common Annode RGB LED for status display |
-| Potentiometer | 1 | ~$2\text{k}\Omega$ | For adjusting LCD screen brightness |
+| Potentiometer | 1 | $\approx 2k\Omega$ | For adjusting LCD screen brightness |
 | Resistor | 3 | $220\Omega$ | LED current limiting |
 | Resistor | 1 | $4.7\text{k}\Omega$ | Keeps the data line high in order to enable communication between the Arduino and the DHT11 |
 | Resistor | 1 | $10\text{k}\Omega$ | Button pull-up resistor |
@@ -70,7 +70,7 @@ A simple demo project using an Arduino UNO R4 WiFi to teach myself some embedded
 ### Other Components Pinout
 | Component From | Connection From | Component To | Connection To | Comment |
 | ---- | ----- | ----- | ----- | ---- |
-| HY1602E | Vo | Potentiometer | 2 | Set to ~$2k\Omega$
+| HY1602E | Vo | Potentiometer | 2 | Set to $\approx2k\Omega$
 
 
 ## Schematic
